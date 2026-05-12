@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Fitfuel Supplement</title>
+    <link rel="stylesheet" href="master.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+    <script src="script.js"></script>
+    <body>
+    <header>
+        <div class="logo">Fitfuel</div>
+        <nav id="nav">
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="menu-toggle" onclick="togglemenu()">&#9776;</div>
+        </div>
+    </header>    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Transform Your Body</h1>
+            <p>Premium supplements For Real Results</p>
+            <button onclick="scrolltoproducts()">Shop Now</button>
+        </div>
+    </section>
+    <section id="products" class="products">
+        <h2>Our Products</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="WheyProteinstrawberry.webp">
+                <h3>Whey Protein</h3>
+                <p>$49.99</p>
+                <button onclick="addtocart()">Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="ON_CREATINE_POWDER_600G_7c4ed6d1-af03-4de2-b232-a4922a4e62fd.webp">
+                <h3>Creatine</h3>
+                <p>$29.99</p>
+                <button onclick="addtocart()">Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="choco_43e8358c-9a3a-40b5-a101-55b77f294ab5.webp">
+                <h3>Mass Gainer</h3>
+                <p>$59.99</p>
+                <button onclick="addtocart()">Buy Now</button>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <button>Send Message</button>
+    </section>
+    <script src="main.js"></script>
+    </body>
+</html>
